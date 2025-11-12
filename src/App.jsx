@@ -21,6 +21,7 @@ import { toastSelector } from "./store/selectors/appSelectors"
 import { setToastAction } from "./store/actions/appActions"
 import { userSelector } from "./store/selectors/userSelector"
 import "./styles/app/style.css"
+import SitewebRoutesProvider from "./routes/SiteProvider"
 // eslint-disable-next-line no-unused-vars
 //import WelcomeRoutesProvider from "./routes/WelcomeRoutesProvider"
 
@@ -35,14 +36,14 @@ function App() {
       }
    }, [appToast])
    if (!user) {
-      //  return (
-      //      <>
-      //          <Toast ref={toast} position='top-left' onHide={() => {
-      //              dispatch(setToastAction(null))
-      //          }} />
-      //          <WelcomeRoutesProvider />
-      //      </>
-      //  )
+       return (
+           <>
+               <Toast ref={toast} position='top-left' onHide={() => {
+                   dispatch(setToastAction(null))
+               }} />
+               <SitewebRoutesProvider/>
+           </>
+       )
    }
    return (
       <div className="d-flex">

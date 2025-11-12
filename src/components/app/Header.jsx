@@ -1,7 +1,7 @@
 import "../../styles/app/header.css"
 import { Button } from "primereact/button"
 import moment from "moment"
-import Image from "../../../public/images/girl.jpg"
+// import Image from "../../public/images/girl.jpg"
 import { Badge } from "primereact/badge"
 import BreadCrumb from "./BreadCrumb"
 import { Sidebar } from "primereact/sidebar"
@@ -90,7 +90,8 @@ export default function Header() {
                   ></Badge>
                </Button>
                <button className="btn p-0 avatar mx-2">
-                  <img src={Image} alt="" className="" />
+                  {/* <img src={Image} alt="" className="" /> */}
+                  <i className="pi pi-user"></i>
                </button>
             </div>
          </header>
